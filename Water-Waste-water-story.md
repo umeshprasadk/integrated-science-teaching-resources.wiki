@@ -12,5 +12,5 @@ https://exhibits.stanford.edu/blrcc/feature/mapping-cholera-19th-century
 https://www.youtube.com/watch?v=lNjrAXGRda4
 
 ## Diarrhoea
-2.  What is Diarrhoea? Causes, Signs and Symptoms, Diagnosis and Treatment.
+*  What is Diarrhoea? Causes, Signs and Symptoms, Diagnosis and Treatment.
  https://www.youtube.com/watch?v=EGtihfAhd_c
