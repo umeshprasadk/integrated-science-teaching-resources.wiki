@@ -14,3 +14,13 @@ https://www.youtube.com/watch?v=FV11MkxCPyA
 ## 3. Digestive system of human body, Aumsum time
 https://www.youtube.com/watch?v=bFczvJp0bpU
  
+
+# Tooth 
+## What are different types of Teeth ?
+https://www.youtube.com/watch?v=ZE-TtFhZlDw
+Source : FreeMedEducation
+## Types of teeth and structure of a tooth
+Source : 
+
+## Parts of Tooth 
+Source : https://www.youtube.com/watch?v=-cR0mZ4XGkk
