@@ -20,7 +20,7 @@ https://www.youtube.com/watch?v=lNjrAXGRda4
 https://www.youtube.com/watch?v=1bdhcQF14iA&app=desktop
  Full episode is at Netflix
 
-#Pandemics related
+# Pandemics related
 * Two of History's Deadliest Plagues Were Linked, With Implications for Another Outbreak
 https://www.nationalgeographic.com/news/2014/1/140129-justinian-plague-black-death-bacteria-bubonic-pandemic/
 *  Math behind social distancing
