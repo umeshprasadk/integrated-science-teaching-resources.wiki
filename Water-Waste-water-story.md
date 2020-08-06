@@ -27,4 +27,5 @@ https://www.nationalgeographic.com/news/2014/1/140129-justinian-plague-black-dea
 https://www.visualcapitalist.com/the-math-behind-social-distancing/
 * Visualizing History of Pandemics 
 https://www.visualcapitalist.com/history-of-pandemics-deadliest/
-
+* Protecting yourself from COVID-19 How to Prevent the Spread of the Novel Coronavirus
+https://www.youtube.com/watch?v=9KcqPNplFqI
