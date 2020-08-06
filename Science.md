@@ -1,4 +1,4 @@
-These resources and reference material grew out of my experiments to teach science to 7th class students at APS remotely during COVID-19 lockdown.
+These resources and reference material grew out of my experiments to teach science to 7th class students at APS ( a community school in Nalanda, Bihar) remotely during COVID-19 lockdown.
 I tried new reference material, a narrative that was different from NCERT script and tried to weave in social sciences, everyday experience of students, and policies etc into the subject. I found that it is quite a bit of work  to find curriculum appropiate material for 12-13 year old students who have just taken their first steps in science and have never thought of subjects in an integrated way. Being remote adds another challenge.
        I  am sharing my experience and reference material used during this experience to wider community so that it helps others in other classes.
  
